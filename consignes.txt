@@ -1,0 +1,103 @@
+
+R1.02 Développement d'interfaces web
+Projet : réalisation d'un site web
+
+Logo Halo DMX
+Contenu
+
+Vous réalisez le site vitrine de « Halo DMX », un pédalier de contrôle lumière qui permet à un musicien de piloter les projecteurs de la scène avec ses pieds, pendant qu'il joue.
+
+Ce site doit intégrer les éléments de réflexion vus en ergonomie (en termes d'accessibilité et de bonnes pratiques). L'organisation du site (nombre de pages, rubriques, navigation) est libre : à vous de la concevoir pour présenter le produit de la façon la plus claire et la plus attractive possible.
+
+Les données fournies incluent :
+
+    Le logo Halo DMX (fond transparent et fond plein). Il doit apparaître sur le site ; il ne doit pas être déformé ni redessiné.
+    Des photos du pédalier et des captures d'écran de son interface (écran 7 pouces et interface web, dossier Images/Captures). Vous devez en inclure au moins quelques-unes. Vous ne devez pas utiliser d'autres images du produit que celles fournies. Vous avez le droit aux retouches et recadrages (par exemple n'afficher qu'une partie). Des images ou vidéos d'illustration supplémentaires peuvent être générées par IA (voir ci-dessous).
+    Une présentation du produit, son public et quelques phrases que le fabricant veut voir apparaître sur le site (Infos Halo DMX.txt).
+    La liste des fonctionnalités (Infos Halo DMX.txt) et une présentation détaillée du produit, de son vocabulaire et de son usage en concert (Présentation détaillée Halo DMX.txt), avec les légendes des captures d'écran fournies.
+    Les caractéristiques techniques, à présenter sous forme de tableau (Caractéristiques techniques.txt).
+    Le tarif et la garantie.
+    Quelques témoignages d'utilisateurs 5 étoiles (Témoignages.txt).
+    Les mentions légales obligatoires, fictives, à compléter avec vos informations d'auteur et d'hébergement (Mentions légales.txt).
+
+Vous pouvez inclure un formulaire de contact (non fonctionnel, HTML uniquement) et une carte pointant vers l'adresse de l'entreprise.
+
+Attention : CMS ou générateur de code interdit, vous devez écrire votre code HTML et CSS.
+Usage de l'intelligence artificielle
+
+    Génération du code HTML et CSS : l'usage de l'IA est interdit (ChatGPT, Copilot, Claude, Gemini, extensions d'éditeur…). Le code doit être écrit par vous.
+    Génération d'images ou de vidéos d'illustration (ambiances de concert, mises en situation…) : autorisée, à condition de fournir pour chaque média le nom du modèle utilisé et le prompt exact. Ces informations doivent être livrées dans un fichier IA.txt placé à la racine du ZIP, et le média doit être signalé comme généré par IA sur le site (légende ou crédits).
+    Un média généré par IA ne doit pas représenter le pédalier lui-même de façon trompeuse : pour montrer le produit, utilisez les photos fournies.
+
+À rendre par les étudiants
+
+    L'URL du site (le site doit être hébergé et accessible sur internet)
+    Un ZIP complet avec les sources HTML, CSS et les médias (images…) du site
+    Le cas échéant, le fichier IA.txt (modèle et prompt de chaque média généré par IA)
+
+Planification des séances (3 séances de développement + 1 séance de validation)
+
+Séance 1 (TP en groupe TD)
+
+    Les étudiants sont informés qu'ils doivent rechercher un hébergeur. Une liste d'hébergeurs est fournie sur Moodle mais ils peuvent étendre leurs recherches, par exemple auprès de leur propre FAI (personnel ou parents).
+    Élaboration de la structure de la/des pages web ; réflexion sur la charte graphique (à partir des couleurs du logo)
+    Début du codage HTML et CSS
+
+Séance 2 (TP en groupe TD)
+
+    Développement du site : codage en HTML & CSS
+
+Séance 3 (TP en groupe TD)
+
+    Développement du site : codage en HTML & CSS
+
+Séance 4 : validation
+
+    Tests de validation, portabilité sur différents navigateurs, responsive design
+    Tests éco-conception et optimisation : temps de chargement de la page d'index (https://pagespeed.web.dev/)
+    Dépôt des fichiers .zip sur WebEtud
+
+Évaluation technique
+
+Rendu de l'URL
+
+    Rendu dans les temps, URL fonctionnelle lors de l'évaluation du site
+
+Évaluation du site web (URL et ZIP du site)
+
+    ZIP rendu dans les temps
+
+Évaluation du contenu : éléments de notation ci-dessous (non exhaustif)
+
+    Complet, lisible, attractif, plaisant, correct en termes d'orthographe et de syntaxe, couleurs harmonieuses et cohérentes avec le logo
+    Le produit et son intérêt sont-ils compris dès la page d'accueil ?
+    L'auteur du site est-il clairement identifié ?
+    L'adresse électronique de l'auteur est-elle pertinente et affichée ?
+    L'information est-elle clairement rédigée et bien hiérarchisée ?
+    Les caractéristiques techniques sont-elles présentées dans un tableau lisible ?
+    Les illustrations ajoutent-elles de la valeur au contenu ? Sont-elles légendées ?
+    Les médias générés par IA sont-ils signalés, et leurs prompts et modèles fournis ?
+    etc.
+
+Évaluation technique : éléments de notation ci-dessous (non exhaustif)
+
+    La mise en forme est-elle positionnée dans du CSS ?
+    Le code HTML et CSS est-il écrit par l'étudiant, sans IA ni générateur ?
+    Le site est-il compatible avec les normes de codage du W3C ? Est-il valide en HTML / CSS ?
+    Les liens, images et formulaires fonctionnent-ils correctement ?
+    Le site est-il compatible avec les versions de navigateurs les plus utilisées ?
+    Le contenu est-il structurellement séparé des éléments de navigation (balises sémantiques header, nav, main, footer…) ?
+    Le temps de chargement du site est-il rapide (images trop lourdes…) ?
+    Toutes les pages de votre site sont-elles correctement reliées entre elles ?
+    Accessibilité : des alternatives textuelles (attribut alt des balises img…) sont-elles mises en place pour transmettre les informations essentielles des images ? Les contrastes sont-ils suffisants ?
+    etc.
+
+Évaluation éco-conception
+
+    Temps de chargement de la page d'index : score PageSpeed >= 90
+
+Pour aller plus loin (bonus)
+
+    « Responsive Design » avec media queries : adaptez le CSS et le rendu de votre site à différents types et tailles d'écrans (PC, tablette, smartphone). Un site de pédalier sera souvent consulté sur téléphone par des musiciens !
+    /!\ Non évalué : utilisation de JavaScript ou de PHP
+
