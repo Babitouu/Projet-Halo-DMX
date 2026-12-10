@@ -1,0 +1,27 @@
+﻿NOM : Halo DMX
+
+SLOGAN : Vos lumières au bout du pied.
+
+ACCROCHE : Halo DMX est un pédalier de contrôle lumière conçu pour les musiciens. Posé au sol à côté de vos pédales d'effets, il pilote les projecteurs de la scène pendant que vous jouez : changement d'ambiance, flash sur le refrain, stroboscope calé sur le tempo… sans régisseur et sans lâcher votre instrument.
+
+POUR QUI : groupes amateurs et semi-professionnels, musiciens solo, petites salles de concert, bars musicaux, troupes de théâtre, salles de répétition.
+
+PHRASES QUE LE FABRICANT VEUT VOIR SUR LE SITE :
+- « Le show lumière d'un vrai concert, sans régisseur. »
+- « Préparez vos scènes chez vous, jouez-les en live d'un coup de pied. »
+- « Compatible avec la quasi-totalité des projecteurs DMX du marché. »
+- « Conçu et assemblé à Toulouse. »
+
+FONCTIONNALITÉS :
+1. Cinq footswitchs robustes : scène précédente, scène suivante et trois touches de variations rapides (couplet, refrain, solo…).
+2. Écran tactile couleur 7 pouces : on voit en un coup d'œil la scène en cours, la suivante et l'état de chaque projecteur.
+3. Scènes et variations : chaque morceau du concert est une scène ; chaque scène contient des variations (couplet, refrain, solo…).
+4. Effets lumineux intégrés : stroboscope, pulsation, arc-en-ciel, chenillard, vague, flash, alternance de couleurs, blackout…
+5. Synchronisation au tempo : les effets suivent le BPM du morceau ; les micros intégrés recalent le tempo sur le jeu réel du groupe.
+6. Contrôle depuis un smartphone : Halo DMX crée son propre réseau WiFi ; une interface web permet de préparer les scènes, choisir les couleurs et régler les intensités depuis un téléphone, une tablette ou un ordinateur, sans rien installer.
+7. Groupes de projecteurs : gauche, centre, droite, face, contre… avec un réglage d'intensité par groupe et un master général.
+8. Transitions douces : fondus réglables entre les scènes et les variations.
+9. Bibliothèque de projecteurs : PAR LED RGB, RGBW, RGBWAUV, gradateurs, lyres, lasers…
+
+TARIF : 349 € TTC (livré avec alimentation 12 V et câble DMX 3 m)
+GARANTIE : 2 ans

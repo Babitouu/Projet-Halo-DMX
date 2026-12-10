@@ -1,0 +1,108 @@
+﻿HALO DMX — PRÉSENTATION DÉTAILLÉE
+(Informations complémentaires pour rédiger les pages du site. Vous pouvez reformuler, résumer, sélectionner.)
+
+================================================================
+1. LE PROBLÈME QUE RÉSOUT HALO DMX
+================================================================
+Dans les petites salles, les bars et les fêtes de village, les groupes jouent souvent sous un éclairage fixe : personne n'est disponible pour piloter la console lumière. Les consoles professionnelles sont chères, complexes, et demandent un régisseur dédié.
+
+Halo DMX met la lumière entre les pieds du musicien. Le show est préparé à l'avance (chez soi ou pendant la balance) ; pendant le concert, le musicien n'a qu'à appuyer sur une pédale pour passer au morceau suivant ou déclencher le refrain.
+
+Philosophie : s'inspirer de la lisibilité des grandes consoles professionnelles, mais pour un musicien non technicien — pas de jargon, pas d'action compliquée, un retour visuel immédiat.
+
+================================================================
+2. LE VOCABULAIRE (expliqué simplement)
+================================================================
+- DMX : le langage standard utilisé par les projecteurs de scène. Un câble DMX relie le pédalier aux projecteurs, qui sont branchés les uns à la suite des autres.
+- Projecteur (ou « fixture ») : une lumière pilotée en DMX : PAR LED, barre LED, lyre (projecteur motorisé qui bouge), laser, stroboscope…
+- Show : l'ensemble de la configuration d'un concert (projecteurs, groupes, morceaux).
+- Scène : l'ambiance lumineuse d'un morceau (ses couleurs, son tempo, ses effets).
+- Variation : une déclinaison de la scène pour une partie du morceau : couplet, refrain, solo, pont…
+- Groupe : un ensemble de projecteurs commandés ensemble (gauche, droite, face, contre…).
+- BPM : battements par minute, le tempo du morceau.
+
+================================================================
+3. SUR SCÈNE : L'ÉCRAN ET LES PÉDALES
+================================================================
+Contraintes prises en compte dès la conception :
+- l'écran est posé au sol et lu à 1,5 – 3 mètres de distance ;
+- la scène est sombre ou éclairée de couleurs vives ;
+- chaque action doit pouvoir être réalisée en moins de 2 secondes ;
+- sur scène, le toucher n'est pas fiable (mains occupées, sueur) : ce sont les pédales qui commandent.
+
+Les 5 pédales, de gauche à droite :
+  PRÉCÉDENT | Q1 | Q2 | Q3 | SUIVANT
+- Précédent / Suivant : changer de morceau.
+- Q1, Q2, Q3 : déclencher instantanément une variation (par exemple couplet, refrain, solo).
+- Dans les menus, les mêmes pédales servent à naviguer : retour, gauche, valider, droite, menu.
+
+L'écran principal (« Live ») affiche en gros caractères :
+- le nom du morceau et sa position dans la setlist (ex. 03 / 12) ;
+- la variation en cours ;
+- le tempo (BPM) et des points qui clignotent sur chaque temps, avec le numéro de mesure ;
+- les couleurs de la scène, rappelées en fond d'écran ;
+- en bas, ce que fait chaque pédale à cet instant.
+L'écran est en anglais (interface internationale).
+
+================================================================
+4. DES LUMIÈRES QUI SUIVENT LA MUSIQUE
+================================================================
+- Effets intégrés : stroboscope, pulsation, flash, arc-en-ciel, chenillard, vague, alternance de couleurs, blackout… Chaque effet se règle (vitesse, intensité, groupes concernés).
+- Calé sur le tempo : les effets battent au rythme du morceau. Mesures en 4/4, 3/4, 7/8… sont gérées.
+- Timeline automatique : on peut programmer les variations d'un morceau (« refrain à la mesure 17, solo à la mesure 41 ») ; il suffit alors de lancer le morceau, après un décompte, et la lumière suit toute seule.
+- Synchronisation sur le jeu réel : deux micros intégrés écoutent le groupe et recalent doucement l'horloge du pédalier si le batteur accélère un peu. Le pédalier ne saute jamais de temps : il se recale en douceur.
+- Transitions douces : fondus réglables entre deux scènes ou deux variations.
+- Masters d'intensité : un réglage global et un réglage par groupe pour baisser la lumière sans retoucher les scènes (par exemple dans une petite salle).
+
+================================================================
+5. LES LYRES (projecteurs motorisés) EN TOUTE SÉCURITÉ
+================================================================
+Une lyre peut éblouir le public si elle est mal orientée. Halo DMX propose :
+- un assistant de sécurisation : on indique les zones interdites (le public) et la position de repos ;
+- des points d'attention : on enregistre où se trouvent le chanteur, le batteur, le guitariste… et les effets savent viser ces points ;
+- des profils d'installation : un profil par salle, que l'on duplique et ajuste d'une date à l'autre ;
+- un test avant concert : pendant la balance, en quelques secondes, on vérifie que tout est en place.
+
+================================================================
+6. PRÉPARER SON SHOW DEPUIS SON TÉLÉPHONE
+================================================================
+- Halo DMX crée son propre réseau WiFi (ou se connecte à celui de la salle).
+- Un QR code affiché sur l'écran permet de s'y connecter en un instant : pas d'application à installer, un simple navigateur suffit (téléphone, tablette, ordinateur).
+- L'interface web propose deux modes :
+  • Live : piloter le show à distance (pratique pour un régisseur en fond de salle) ;
+  • Édition : créer les morceaux, choisir les couleurs avec une roue chromatique, régler les effets, construire la timeline des variations.
+- Les intensités de chaque groupe se règlent avec des curseurs, en temps réel.
+- Des outils de contrôle permettent de visualiser ce que reçoivent les projecteurs, canal par canal.
+
+================================================================
+7. COMPATIBILITÉ
+================================================================
+- Fonctionne avec les projecteurs au standard DMX512 : PAR LED (RGB, RGBW, RGBWA+UV), barres LED, gradateurs, lyres, lasers, machines à effets…
+- Une bibliothèque de modèles de projecteurs est fournie ; il est possible d'en créer de nouveaux depuis l'interface web.
+- Jusqu'à 512 canaux DMX, soit plusieurs dizaines de projecteurs.
+
+================================================================
+8. UN CONCERT TYPE AVEC HALO DMX
+================================================================
+1. À la maison : le guitariste prépare la setlist sur son téléphone, une scène par morceau, avec couplet/refrain/solo.
+2. À la balance : il branche le pédalier aux projecteurs de la salle, choisit le profil de la salle, lance le test avant concert.
+3. Au concert : il allume, l'écran affiche le premier morceau. Un appui sur SUIVANT entre chaque titre, Q2 pour le refrain, Q3 pour le solo. Le reste suit le tempo tout seul.
+
+================================================================
+9. LÉGENDES DES CAPTURES FOURNIES (dossier Images/Captures)
+================================================================
+ecran-live-scene.png ............ L'écran principal pendant un morceau : nom de la scène, variation active, tempo.
+ecran-live-tempo.png ............ Les points de tempo et le numéro de mesure qui battent avec la musique.
+ecran-live-timeline.png ......... Démarrage d'un morceau programmé : la timeline des variations en bas de l'écran.
+ecran-menu.png .................. Le menu de configuration de l'appareil.
+ecran-liste-projecteurs.png ..... La liste des projecteurs connectés et leur couleur en temps réel.
+ecran-effet-pulse.png ........... Réglage d'un effet (pulsation) avec sa courbe.
+ecran-test-avant-concert.png .... Le test avant concert des lyres.
+ecran-points-attention-lyres.png  Les points d'attention (chanteur, batteur…) visés par les lyres.
+ecran-moniteur-dmx.png .......... Le moniteur DMX : la valeur envoyée sur chaque canal.
+web-mobile-accueil.png .......... L'interface web sur smartphone : la scène en cours et les variations.
+web-choix-couleur.png ........... Le choix des couleurs depuis l'interface web.
+web-intensites-groupes.png ...... Le réglage des intensités par groupe de projecteurs.
+web-vue-scene.png ............... La vue scène de l'interface web.
+
+Remarque : les captures montrent parfois l'ancien nom de travail « Pedal DMX ». Le nom commercial est Halo DMX.

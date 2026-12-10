@@ -363,7 +363,7 @@ a {
 }
 
 .footer {
-  height: 100px;
+  height: 50px;
   padding: 0 4.5vw;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
@@ -533,4 +533,8 @@ a {
   .footer p {
     display: none;
   }
+}
+#Logo-footer {
+  width:100px;
+  height:100px;
 }

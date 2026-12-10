@@ -1,0 +1,35 @@
+﻿MENTIONS LÉGALES (informations fictives, à usage pédagogique)
+
+1. Informations générales
+Nom du site : Halo DMX
+Adresse du site : www.halo-dmx.fr
+
+Éditeur du site :
+Halo DMX SAS — Conception et fabrication de contrôleurs d'éclairage scénique
+12 allée des Techniciens, 31400 Toulouse
+Téléphone : 05 00 00 00 00
+Email : contact@halo-dmx.fr
+Capital social : 10 000 €
+RCS Toulouse 999 777 555
+Numéro SIRET : 999 777 555 00012
+Numéro de TVA intracommunautaire : FR00 999777555
+Directeur de la publication : M. Jean Lumen
+
+2. Hébergement
+Le site est hébergé par : [à compléter par l'étudiant avec son hébergeur réel]
+
+3. Conception du site
+Site réalisé par : [Prénom NOM de l'étudiant], étudiant en BUT Informatique, IUT de Toulouse
+Contact : [adresse mail de l'étudiant]
+
+4. Propriété intellectuelle
+L'ensemble des contenus de ce site (textes, logo, photographies, captures d'écran) est la propriété exclusive de Halo DMX SAS. Toute reproduction, totale ou partielle, sans autorisation écrite préalable est interdite.
+
+5. Données personnelles
+Les informations saisies dans le formulaire de contact sont uniquement destinées à répondre à votre demande. Conformément au Règlement général sur la protection des données (RGPD), vous disposez d'un droit d'accès, de rectification et de suppression de vos données en écrivant à contact@halo-dmx.fr.
+
+6. Cookies
+Ce site n'utilise aucun cookie de suivi.
+
+7. Responsabilité
+Halo DMX SAS s'efforce de fournir des informations exactes et à jour, mais ne saurait être tenue responsable des erreurs ou omissions. Les caractéristiques techniques sont données à titre indicatif et peuvent évoluer sans préavis.
