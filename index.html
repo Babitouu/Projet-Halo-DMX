@@ -54,36 +54,33 @@
       <article class="product-gallery">
         <div class="image-slider" data-image-slider role="region"
           aria-roledescription="carrousel" aria-label="Vues du pédalier Halo DMX">
-          <div class="slider-track" data-slider-track>
-            <figure class="slider-slide" data-slider-slide role="group" aria-roledescription="diapositive"
-              aria-label="1 sur 3" aria-hidden="false">
-              <img src="Images/combined-image.jpg" alt="Première vue du pédalier Halo DMX">
-            </figure>
-            <figure class="slider-slide" data-slider-slide role="group" aria-roledescription="diapositive"
-              aria-label="2 sur 3" aria-hidden="true">
-              <img src="Images/combined-image.jpg" alt="Deuxième vue du pédalier Halo DMX">
-            </figure>
-            <figure class="slider-slide" data-slider-slide role="group" aria-roledescription="diapositive"
-              aria-label="3 sur 3" aria-hidden="true">
-              <img src="Images/combined-image.jpg" alt="Troisième vue du pédalier Halo DMX">
-            </figure>
-          </div>
-          <div class="slider-controls">
-            <button class="slider-arrow" type="button" data-slider-prev aria-label="Image précédente">‹</button>
-            <div class="slider-dots" role="group" aria-label="Choisir une image">
-              <button class="slider-dot is-active" type="button" data-slide-index="0"
-                aria-label="Afficher la première vue" aria-pressed="true"></button>
-              <button class="slider-dot" type="button" data-slide-index="1"
-                aria-label="Afficher la deuxième vue" aria-pressed="false"></button>
-              <button class="slider-dot" type="button" data-slide-index="2"
-                aria-label="Afficher la troisième vue" aria-pressed="false"></button>
+          <div class="slider-track">
+            <div class="slider-sequence">
+              <figure class="slider-slide" role="group" aria-roledescription="diapositive" aria-label="1 sur 3">
+                <img src="Images/combined-image.jpg" alt="Première vue du pédalier Halo DMX">
+              </figure>
+              <figure class="slider-slide" role="group" aria-roledescription="diapositive" aria-label="2 sur 3">
+                <img src="Images/combined-image.jpg" alt="Deuxième vue du pédalier Halo DMX">
+              </figure>
+              <figure class="slider-slide" role="group" aria-roledescription="diapositive" aria-label="3 sur 3">
+                <img src="Images/combined-image.jpg" alt="Vue de face du pédalier Halo DMX">
+              </figure>
             </div>
-            <button class="slider-arrow" type="button" data-slider-next aria-label="Image suivante">›</button>
+            <div class="slider-sequence" aria-hidden="true">
+              <figure class="slider-slide">
+                <img src="Images/combined-image.jpg" alt="">
+              </figure>
+              <figure class="slider-slide">
+                <img src="Images/combined-image.jpg" alt="">
+              </figure>
+              <figure class="slider-slide">
+                <img src="Images/combined-image.jpg" alt="">
+              </figure>
+            </div>
           </div>
         </div>
         <div class="gallery-meta">
           <h3>Différentes vues</h3>
-          <p data-slider-status aria-live="polite">1 / 3</p>
         </div>
       </article>
     </section>
@@ -131,7 +128,6 @@
     <p>Halo DMX corporation</p>
     <a href="#top">Revenir en haut ↑</a>
   </footer>
-  <script src="js/image-slider.js" defer></script>
 </body>
 
 </html>
