@@ -184,7 +184,7 @@ a {
   display: flex;
   width: max-content;
   height: 100%;
-  animation: gallery-scroll 42s linear infinite;
+  animation: gallery-scroll 30s linear infinite;
 }
 
 .slider-sequence {
