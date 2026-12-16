@@ -306,10 +306,10 @@ a {
   font-size: 12px;
   text-align: right;
 }
-
 .about {
-  background: var(--blanc-cassé);
-  color: var(--noir-profond);
+  background: var(--noir-profond);
+  color: var(--blanc-cassé);
+  border-top: 1px solid var(--line);
 }
 
 .about-grid {
@@ -336,16 +336,17 @@ a {
   line-height: 1.35;
 }
 
+/* CHANGEMENT : Bordures sombres remplacées par var(--line) pour rester visibles sur fond noir */
 .services {
   margin: 0;
-  border-top: 1px solid var(--line-dark);
+  border-top: 1px solid var(--line);
 }
 
 .services div {
   display: grid;
   grid-template-columns: 44px 1fr;
   padding: 17px 0;
-  border-bottom: 1px solid var(--line-dark);
+  border-bottom: 1px solid var(--line);
 }
 
 .services dt {
@@ -358,10 +359,12 @@ a {
   font-size: 16px;
 }
 
+/* CHANGEMENT : Fond blanc cassé / texte noir remplacé par fond noir profond / texte blanc cassé */
 .contact {
   min-height: 520px;
-  background: var(--blanc-cassé);
-  color: var(--noir-profond);
+  background: var(--noir-profond);
+  color: var(--blanc-cassé);
+  border-top: 1px solid var(--line);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -390,6 +393,7 @@ a {
   grid-template-columns: 1fr 1fr 1fr;
   align-items: center;
   font-size: 12px;
+  border-top: 1px solid var(--line);
 }
 
 .footer p {
@@ -548,4 +552,25 @@ a {
 }
 #Halo_front{
   margin-top : 250px;
+}
+
+#specifications th,
+#specifications td {
+  border-bottom: 1px solid var(--line);
+}
+
+#contact input,
+#contact textarea {
+  color: var(--blanc-cassé);
+  background: var(--noir-graphite);
+  border: 1px solid var(--line);
+}
+
+#contact button {
+  color: var(--noir-profond);
+  background: var(--blanc-cassé);
+}
+
+#mentions-legales {
+  border-top: 1px solid var(--line);
 }
