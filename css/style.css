@@ -576,81 +576,27 @@ a {
 }
 .commande-box {
   max-width: 920px;
-  max-width: 920px;
-  margin: 12px auto 60px;
-  margin-left: auto;
-
-  margin-right: auto;
+  margin: 40px auto 60px;
   padding: 36px;
-  padding-top: 36px;
-
-  padding-bottom: 36px;
-
-  background: var(--noir-graphite);
-  background-color: var(--noir-graphite);
-  border: 1px solid var(--line);
-  border-style: solid;
-  border-width: 1px;
-
+  background: var(--noir-graphite, #000000);
+  border: 2px solid rgba(245, 245, 240, 0.45);
 }
 
-.commande-box h2 {
-  margin: 0 0 12px;
-
-  margin-bottom: 12px;
-  font-size: 34px;
-  font-weight: 500;
-
-  font-style: normal;
-}
-
-
-.commande-box h3 {
-  margin: 22px 0 8px;
-  font-size: 20px;
-
-  font-weight: 500;
-  line-height: normal;
-
-}
-
-.commande-box p {
-  margin: 6px 0;
-  font-size: 18px;
-  text-align: left;
-}
-
-.commande-box form {
-  margin-top: 20px;
-  display: block;
-}
-
-.commande-box label {
-  display: block;
-  margin-top: 14px;
-  margin-bottom: 6px;
-
-  font-size: 17px;
-  font-weight: normal;
-}
-
-.commande-box input {
+.commande-box input,
+.commande-box select {
   width: 100%;
-  min-width: 0;
-
   box-sizing: border-box;
   padding: 12px 14px;
-  padding-left: 14px;
-  padding-right: 14px;
-  font-size: 17px;
+  font-size: 16px;
+  color: var(--blanc-cassé, #F5F5F0);
+  background: var(--noir-profond, #0A0A0A);
+  border: 1.5px solid rgba(245, 245, 240, 0.35);
+}
 
-  color: var(--blanc-cassé);
-  background: var(--noir-profond);
-
-  background-color: var(--noir-profond);
-
-  border: 1px solid var(--line);
-  border-radius: 0;
+.commande-box input:focus,
+.commande-box select:focus {
+  outline: none;
+  border-color: var(--blanc-cassé, #F5F5F0);
 }
 
 .carte-ligne {
