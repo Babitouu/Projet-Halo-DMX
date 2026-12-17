@@ -643,7 +643,7 @@ a {
   padding-left: 14px;
   padding-right: 14px;
   font-size: 17px;
-  
+
   color: var(--blanc-cassé);
   background: var(--noir-profond);
 
@@ -674,4 +674,5 @@ a {
   border: 1px solid var(--blanc-cassé);
   border-radius: 0;
   cursor: pointer;
+  
 }
