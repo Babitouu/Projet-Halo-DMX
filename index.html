@@ -108,24 +108,9 @@
       </a>
     </section>
   </main>
-<div>
-  <p>Commander</p>
-  <p><a href="#commander">349 € TTC</a></p>
-  <p>garantie 2 ans</p>
-  <p>inclus : alimentation 12 V et cable DMX 3 m</p>
-  <a href="#commander">Commander</a>
+
 </div>
-  <footer class="footer">
-    <a class="brand footer-brand" href="#top">
-      <img id="Logo-footer" src="Images/HaloDMX.png" alt="">
-      <span>Halo.</span>
-    </a>
-    <p>Halo DMX corporation</p>
-    <a href="#top">Revenir en haut ↑</a>
-  </footer>
-  <div id="commander" class="modal">
-  <div class="modal-box">
-    <a class="modal-close" href="#top" aria-label="Fermer">✕</a>
+ <section id="commander" class="commande-box">
     <h2>Commander Halo DMX</h2>
     <p><strong>349 € TTC</strong> — Garantie 2 ans</p>
     <p>Inclus : alimentation 12 V et câble DMX 3 m</p>
@@ -137,10 +122,27 @@
       <label for="email">Email</label>
       <input type="email" id="email" name="email" required>
 
+      <h3>Informations de carte</h3>
+
+      <label for="carte">Numéro de carte</label>
+      <input type="text" id="carte" name="carte" placeholder="6767 6767 6767 6767" required>
+
+      <div class="carte-ligne">
+        <div>
+          <label for="expiration">Expiration</label>
+          <input type="text" id="expiration" name="expiration" placeholder="MM/AA" required>
+        </div>
+        <div>
+          <label for="cvv">CVV</label>
+          <input type="text" id="cvv" name="cvv" placeholder="123" required>
+        </div>
+      </div>
+
       <button type="submit">Valider la précommande</button>
     </form>
+  </section>
   </div>
-</div>
+
 </body>
 
 </html>
