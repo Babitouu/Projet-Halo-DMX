@@ -19,7 +19,7 @@
       <a href="#work">Fonction</a>
       <a href="#about">Application</a>
       <a href="#about">Spécifications</a>
-      <a class="nav-contact" href="#contact">Précommander</a>
+      <a class="nav-contact" href="#commander">Précommander</a>
     </nav>
   </header>
 
@@ -110,10 +110,10 @@
   </main>
 <div>
   <p>Commander</p>
-  <p>349 € TTC</p>
+  <p><a href="#commander">349 € TTC</a></p>
   <p>garantie 2 ans</p>
   <p>inclus : alimentation 12 V et cable DMX 3 m</p>
-  <a href="#contact">Commander</a>
+  <a href="#commander">Commander</a>
 </div>
   <footer class="footer">
     <a class="brand footer-brand" href="#top">
@@ -123,6 +123,24 @@
     <p>Halo DMX corporation</p>
     <a href="#top">Revenir en haut ↑</a>
   </footer>
+  <div id="commander" class="modal">
+  <div class="modal-box">
+    <a class="modal-close" href="#top" aria-label="Fermer">✕</a>
+    <h2>Commander Halo DMX</h2>
+    <p><strong>349 € TTC</strong> — Garantie 2 ans</p>
+    <p>Inclus : alimentation 12 V et câble DMX 3 m</p>
+
+    <form action="#top" method="post">
+      <label for="nom">Nom</label>
+      <input type="text" id="nom" name="nom" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <button type="submit">Valider la précommande</button>
+    </form>
+  </div>
+</div>
 </body>
 
 </html>
