@@ -291,6 +291,38 @@ a {
   letter-spacing: -0.045em;
 }
 
+.liste-avis {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px 32px;
+  width: 100%;
+  max-width: 1100px;
+  margin: 48px auto 0;
+}
+
+.avis-client {
+  min-height: 260px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: var(--couleur-surface);
+  border: 2px solid var(--couleur-bordure-forte);
+}
+
+.avis-etoiles {
+  color: #f4cf3a;
+  font-size: 30px;
+}
+
+.avis-auteur {
+  line-height: 1.45;
+}
+
+.avis-commentaire {
+  color: var(--couleur-texte-secondaire);
+}
+
 .section-specifications {
   border-top: 1px solid var(--couleur-bordure);
 }
