@@ -17,10 +17,10 @@
     </a>
     <nav class="navigation-principale" aria-label="Navigation principale">
       <a href="#produit">Fonction</a>
-      <a href="#informations">Application</a>
+      <a href="#informations">Avis</a>
       <a href="#specifications">Spécifications</a>
       <a href="mentionlegales.html">Mentions légales</a>
-      <a class="lien-precommande" href="formulaire.html">Précommander</a>
+      <a class="precommander" href="formulaire.html">Précommander</a>
     </nav>
   </header>
 
@@ -30,24 +30,28 @@
         <p class="sur-titre">Halo DMX</p>
         <h1 id="titre-accroche">Vos lumières au bout du<em>pied.</em></h1>
         <p class="texte-accroche">Le show lumière d'un vrai concert, sans régisseur.</p>
-        <a class="lien-souligne" href="#produit">Découvez le produit<span aria-hidden="true">↓</span></a>
-        <a class="lien-souligne" href="formulaire.html#precommande">Précommander — 349 €</a>
+        <div class = "boutons">
+          <a class="lien-souligne" href="#produit">Découvez le produit<span aria-hidden="true">↓</span></a>
+          <a class="precommander" href="formulaire.html#precommande">Précommander</a>
+        </div>
       </div>
       <img class="image-accroche" src="Images/Image ChatGPT 6 nov. 2026, 01_43_18-2.jpg"
         alt="Pédalier de contrôle lumière Halo DMX">
     </section>
 
     <section class="section-produit" id="produit" aria-labelledby="titre-galerie">
-      <div class="description-produit">
-        <h1>qu'est ce que c'est ?</h1>
-        <p>Halo DMX est un pédalier de contrôle lumière conçu pour les musiciens. Posé au sol à côté de vos pédales
-          d'effets, il pilote les projecteurs de la scène pendant que vous jouez : changement d'ambiance, flash sur le
-          refrain, stroboscope calé sur le tempo… sans régisseur et sans lâcher votre instrument.</p>
+      <div class="description-produit-public-cible">
+        <div class="description-produit">
+          <h1>qu'est ce que c'est ?</h1>
+          <p>Halo DMX est un pédalier de contrôle lumière conçu pour les musiciens. Posé au sol à côté de vos pédales
+            d'effets, il pilote les projecteurs de la scène pendant que vous jouez : changement d'ambiance, flash sur le
+            refrain, stroboscope calé sur le tempo… sans régisseur et sans lâcher votre instrument.</p>
+        </div>
+        <div class="public-cible">
+          <h1>pour qui ?</h1>
+          <p>groupes amateurs et semi-professionnels, musiciens solo, petites salles de concert, bars musicaux, troupes de
+            théâtre, salles de répétition.</p>
       </div>
-      <div class="public-cible">
-        <h1>pour qui ?</h1>
-        <p>groupes amateurs et semi-professionnels, musiciens solo, petites salles de concert, bars musicaux, troupes de
-          théâtre, salles de répétition.</p>
       </div>
       <div class="entete-galerie">
         <p class="sur-titre">Galerie</p>
@@ -82,14 +86,25 @@
           </div>
         </div>
         <div class="legende-galerie">
-          <h3>Différentes vues</h3>
         </div>
       </article>
     </section>
 
     <section class="section-informations" id="informations" aria-labelledby="titre-informations">
-      <p class="sur-titre">INFORMATIONS SUPPLEMENTAIRES</p>
-      <h2 id="titre-informations">la perfection au <br>bout des pieds</h2>
+      <p class="sur-titre">Avis de nos clients</p>
+      <table>
+        <tr>
+          <td>
+            ★★★★★ <br>
+             — Léa M., guitariste du groupe Les Pieds Nickelés <br>
+            « On jouait toujours sous les mêmes néons blancs. Depuis qu'on a Halo DMX, chaque morceau a sa couleur et le public nous dit que ça fait "vrai concert". 
+            <br> Le tap tempo sur le strobe pendant le dernier refrain, c'est notre petit effet ! » 
+            <br> Toulouse
+          </td>
+        </tr>
+      </table>
+
+      </section>
     </section>
 
     <section class="section-specifications" id="specifications" aria-labelledby="titre-specifications">
@@ -154,9 +169,18 @@
             <th class="nom-caracteristique" scope="row">Mémoire</th>
             <td class="valeur-caracteristique">Plusieurs centaines de scènes enregistrables</td>
           </tr>
+          <tr>
+            <th class="nom-caracteristique" scope="row">Compatibilité</th>
+            <td class="valeur-caracteristique">Compatible avec la quasi-totalité des projecteurs DMX du marché.</td>
+          </tr>
+          <tr>
+            <th class="nom-caracteristique" scope="row">Conception</th>
+            <td class="valeur-caracteristique">Conçu et assemblé à Toulouse.</td>
+          </tr>
         </tbody>
       </table>
     </section>
+    
   </main>
 
   <footer class="pied-page">

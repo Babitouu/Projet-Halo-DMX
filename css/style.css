@@ -43,6 +43,10 @@ a {
   align-items: center;
   justify-content: space-between;
   border-bottom: 1px solid var(--couleur-bordure);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background-color: var(--couleur-fond);
 }
 
 .identite-marque {
@@ -79,12 +83,6 @@ a {
   opacity: 0.6;
 }
 
-.lien-precommande {
-  padding: 11px 16px;
-  border: 1px solid var(--couleur-texte);
-  border-radius: 999px;
-}
-
 .accroche {
   min-height: calc(100vh - 88px);
   display: grid;
@@ -94,7 +92,7 @@ a {
 }
 
 .contenu-accroche {
-  padding: 7vw 4vw 7vw 4.5vw;
+  padding-left:100px;
 }
 
 .sur-titre {
@@ -116,8 +114,7 @@ a {
 }
 
 .accroche h1 em {
-  display: block;
-  margin-left: 0.55em;
+  margin-left: 20px;
   color: var(--couleur-texte-secondaire);
   font-weight: 400;
 }
@@ -129,6 +126,15 @@ a {
   line-height: 1.55;
 }
 
+.boutons {
+  display:flex;
+  gap : 30px;
+}
+
+#titre-accroche{
+  max-width: 70%;
+}
+
 .lien-souligne {
   display: table;
   margin-top: 16px;
@@ -138,6 +144,13 @@ a {
   font-weight: 500;
 }
 
+.precommander{
+  display:inline-block;
+  background-color: var(--couleur-texte);
+  color: var(--couleur-surface);
+  padding : 8px 20px;
+  border-radius : 999px;
+}
 .lien-souligne span {
   margin-left: 18px;
 }
@@ -152,6 +165,10 @@ a {
 .section-informations,
 .section-specifications {
   padding: 110px 4.5vw;
+}
+.description-produit-public-cible{
+  display:flex;
+  justify-content:space-around;
 }
 
 .description-produit,
@@ -170,9 +187,11 @@ a {
 
 .description-produit p,
 .public-cible p {
-  margin: 0;
+  display:flex;
+  max-width: 400px;
   color: var(--couleur-texte-secondaire);
   line-height: 1.7;
+  
 }
 
 .entete-galerie {
@@ -258,17 +277,6 @@ a {
   }
 }
 
-.legende-galerie {
-  padding-top: 14px;
-}
-
-.legende-galerie h3 {
-  margin: 0;
-  font-family: "Instrument Serif", Georgia, serif;
-  font-size: 28px;
-  font-weight: 400;
-}
-
 .section-informations {
   border-top: 1px solid var(--couleur-bordure);
 }
@@ -349,23 +357,6 @@ a {
 .panneau-contenu a {
   text-decoration: underline;
   text-underline-offset: 3px;
-}
-
-.entete-precommande {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  margin-bottom: 32px;
-}
-
-.entete-precommande .sur-titre {
-  margin-bottom: 12px;
-}
-
-.entete-precommande h2,
-.entete-precommande p {
-  margin-top: 0;
 }
 
 .prix-total {
@@ -478,10 +469,6 @@ a {
     min-height: 76px;
   }
 
-  .navigation-principale a:not(.lien-precommande) {
-    display: none;
-  }
-
   .accroche {
     min-height: auto;
     grid-template-columns: 1fr;
@@ -521,10 +508,6 @@ a {
 
   .identite-marque {
     font-size: 18px;
-  }
-
-  .lien-precommande {
-    padding: 9px 12px;
   }
 
   .contenu-accroche {
