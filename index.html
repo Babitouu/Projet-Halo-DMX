@@ -10,212 +10,166 @@
 </head>
 
 <body>
-  <header class="header">
-    <a class="brand" href="#top" aria-label="HALO.">
-      <img class="brand-logo" src="Images/HaloDMX-transparent.png" alt="">
+  <header class="entete-site">
+    <a class="identite-marque" href="#accueil" aria-label="HALO.">
+      <img class="logo-marque" src="Images/HaloDMX-transparent.png" alt="">
       <span>Halo.</span>
     </a>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="#work">Fonction</a>
-      <a href="#about">Application</a>
-      <a href="#about">Spécifications</a>
-      <a href="mentionlegal.html">Mentions légales</a>
-      <a class="nav-contact" href="formulaire.html">Précommander</a>
+    <nav class="navigation-principale" aria-label="Navigation principale">
+      <a href="#produit">Fonction</a>
+      <a href="#informations">Application</a>
+      <a href="#specifications">Spécifications</a>
+      <a href="mentionlegales.html">Mentions légales</a>
+      <a class="lien-precommande" href="formulaire.html">Précommander</a>
     </nav>
   </header>
 
-  <main id="top">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">Halo DMX</p>
-        <h1 id="hero-title">Vos lumières au bout du<em>pied.</em></h1>
-        <p class="hero-text">Le show lumière d'un vrai concert, sans régisseur.</p>
-        <a class="text-link" href="#work">Découvez le produit<span aria-hidden="true">↓</span></a> <a class="text-link"
-          href="#commander">Précommander — 349 €</a>
-
-
+  <main id="accueil">
+    <section class="accroche" aria-labelledby="titre-accroche">
+      <div class="contenu-accroche">
+        <p class="sur-titre">Halo DMX</p>
+        <h1 id="titre-accroche">Vos lumières au bout du<em>pied.</em></h1>
+        <p class="texte-accroche">Le show lumière d'un vrai concert, sans régisseur.</p>
+        <a class="lien-souligne" href="#produit">Découvez le produit<span aria-hidden="true">↓</span></a>
+        <a class="lien-souligne" href="formulaire.html#precommande">Précommander — 349 €</a>
       </div>
-      <img id="Halo_front" src="Images/Image ChatGPT 6 nov. 2026, 01_43_18-2.jpg"
+      <img class="image-accroche" src="Images/Image ChatGPT 6 nov. 2026, 01_43_18-2.jpg"
         alt="Pédalier de contrôle lumière Halo DMX">
     </section>
 
-    <section class="work" id="work" aria-labelledby="work-title">
-      <div id="explication">
+    <section class="section-produit" id="produit" aria-labelledby="titre-galerie">
+      <div class="description-produit">
         <h1>qu'est ce que c'est ?</h1>
         <p>Halo DMX est un pédalier de contrôle lumière conçu pour les musiciens. Posé au sol à côté de vos pédales
           d'effets, il pilote les projecteurs de la scène pendant que vous jouez : changement d'ambiance, flash sur le
           refrain, stroboscope calé sur le tempo… sans régisseur et sans lâcher votre instrument.</p>
       </div>
-      <div id="pour_qui">
+      <div class="public-cible">
         <h1>pour qui ?</h1>
         <p>groupes amateurs et semi-professionnels, musiciens solo, petites salles de concert, bars musicaux, troupes de
           théâtre, salles de répétition.</p>
       </div>
-      <div class="section-heading">
-        <p class="eyebrow">Galerie</p>
-        <h2 id="work-title">Le pédalier Halo DMX</h2>
+      <div class="entete-galerie">
+        <p class="sur-titre">Galerie</p>
+        <h2 id="titre-galerie">Le pédalier Halo DMX</h2>
       </div>
-      <article class="product-gallery">
-        <div class="image-slider" data-image-slider role="region" aria-roledescription="carrousel"
+      <article class="galerie-produit">
+        <div class="galerie-defilante" role="region" aria-roledescription="carrousel"
           aria-label="Vues du pédalier Halo DMX">
-          <div class="slider-track">
-            <div class="slider-sequence">
-              <figure class="slider-slide" role="group" aria-roledescription="diapositive" aria-label="1 sur 3">
+          <div class="piste-galerie">
+            <div class="serie-galerie">
+              <figure class="vue-galerie" role="group" aria-roledescription="diapositive" aria-label="1 sur 3">
                 <img src="Images/combined-image.jpg" alt="Première vue du pédalier Halo DMX">
               </figure>
-              <figure class="slider-slide" role="group" aria-roledescription="diapositive" aria-label="2 sur 3">
+              <figure class="vue-galerie" role="group" aria-roledescription="diapositive" aria-label="2 sur 3">
                 <img src="Images/combined-image.jpg" alt="Deuxième vue du pédalier Halo DMX">
               </figure>
-              <figure class="slider-slide" role="group" aria-roledescription="diapositive" aria-label="3 sur 3">
+              <figure class="vue-galerie" role="group" aria-roledescription="diapositive" aria-label="3 sur 3">
                 <img src="Images/combined-image.jpg" alt="Vue de face du pédalier Halo DMX">
               </figure>
             </div>
-            <div class="slider-sequence" aria-hidden="true">
-              <figure class="slider-slide">
+            <div class="serie-galerie" aria-hidden="true">
+              <figure class="vue-galerie">
                 <img src="Images/combined-image.jpg" alt="">
               </figure>
-              <figure class="slider-slide">
+              <figure class="vue-galerie">
                 <img src="Images/combined-image.jpg" alt="">
               </figure>
-              <figure class="slider-slide">
+              <figure class="vue-galerie">
                 <img src="Images/combined-image.jpg" alt="">
               </figure>
-
             </div>
           </div>
         </div>
-        <div class="gallery-meta">
+        <div class="legende-galerie">
           <h3>Différentes vues</h3>
         </div>
       </article>
     </section>
 
-    <section class="about" id="about" aria-labelledby="about-title">
-      <p class="eyebrow">INFORMATIONS SUPPLEMENTAIRES</p>
-      <div class="about-grid">
-        <h2 id="about-title">la perfection au <br>bout des pieds</h2>
-
-      </div>
+    <section class="section-informations" id="informations" aria-labelledby="titre-informations">
+      <p class="sur-titre">INFORMATIONS SUPPLEMENTAIRES</p>
+      <h2 id="titre-informations">la perfection au <br>bout des pieds</h2>
     </section>
 
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-      <table class="table c-specs__table">
+    <section class="section-specifications" id="specifications" aria-labelledby="titre-specifications">
+      <table class="tableau-specifications">
         <thead>
-          <tr class="feature">
-            <td class="title" id="informationsGenerales">
+          <tr>
+            <th class="titre-tableau" id="titre-specifications" colspan="2">
               <h2>Caractéristiques</h2>
-            </td>
+            </th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td class="label">
-              <h3>Processeur</h3>
-            </td>
-            <td class="value">ESP32-P4 double cœur 400 MHz</td>
-            <td class="checkbox"></td>
-          </tr>
-
-          <tr>
-            <td class="label">
-              <h3>Écran</h3>
-            </td>
-            <td class="value">
-              Tactile capacitif 7 pouces, 1024 × 600 pixels
-            </td>
+            <th class="nom-caracteristique" scope="row">Processeur</th>
+            <td class="valeur-caracteristique">ESP32-P4 double cœur 400 MHz</td>
           </tr>
           <tr>
-            <td class="label">
-              <h3>Commandes</h3>
-            </td>
-            <td class="value">5 footswitchs (Précédent, Suivant, Mode, Tap)</td>
-            <td class="checkbox"></td>
+            <th class="nom-caracteristique" scope="row">Écran</th>
+            <td class="valeur-caracteristique">Tactile capacitif 7 pouces, 1024 × 600 pixels</td>
           </tr>
           <tr>
-            <td class="label">
-              <h3>Sortie lumière </h3>
-            </td>
-            <td class="value">DMX512, 1 univers (512 canaux), connecteur XLR 3 broches</td>
-            <td class="checkbox"></td>
+            <th class="nom-caracteristique" scope="row">Commandes</th>
+            <td class="valeur-caracteristique">5 footswitchs (Précédent, Suivant, Mode, Tap)</td>
           </tr>
           <tr>
-            <td class="label">
-              <h3>Fréquence DMX</h3>
-            </td>
-            <td class="value">40 trames par seconde</td>
-            <td class="checkbox"></td>
+            <th class="nom-caracteristique" scope="row">Sortie lumière</th>
+            <td class="valeur-caracteristique">DMX512, 1 univers (512 canaux), connecteur XLR 3 broches</td>
           </tr>
           <tr>
-            <td class="label">
-              <h3>Audio</h3>
-            </td>
-            <td class="value">2 microphones intégrés (synchronisation au tempo)</td>
-            <td class="checkbox"></td>
+            <th class="nom-caracteristique" scope="row">Fréquence DMX</th>
+            <td class="valeur-caracteristique">40 trames par seconde</td>
           </tr>
           <tr>
-            <td class="label">
-              <h3>Connectivité</h3>
-            </td>
-            <td class="value">WiFi (point d'accès intégré ou connexion à un réseau existant)</td>
-            <td class="checkbox"></td>
+            <th class="nom-caracteristique" scope="row">Audio</th>
+            <td class="valeur-caracteristique">2 microphones intégrés (synchronisation au tempo)</td>
           </tr>
           <tr>
-            <td class="label">
-              <h3>Interface de réglage</h3>
-            </td>
-            <td class="value">Navigateur web (smartphone, tablette, ordinateur)</td>
-            <td class="checkbox"></td>
+            <th class="nom-caracteristique" scope="row">Connectivité</th>
+            <td class="valeur-caracteristique">WiFi (point d'accès intégré ou connexion à un réseau existant)</td>
           </tr>
           <tr>
-            <td class="label">
-              <h3>Alimentation</h3>
-            </td>
-            <td class="value">12 V continu, 2 A (adaptateur fourni)</td>
-            <td class="checkbox"></td>
+            <th class="nom-caracteristique" scope="row">Interface de réglage</th>
+            <td class="valeur-caracteristique">Navigateur web (smartphone, tablette, ordinateur)</td>
           </tr>
           <tr>
-            <td class="label">
-              <h3>Boîtier</h3>
-            </td>
-            <td class="value">Bois, peinture noire mate</td>
-            <td class="checkbox"></td>
+            <th class="nom-caracteristique" scope="row">Alimentation</th>
+            <td class="valeur-caracteristique">12 V continu, 2 A (adaptateur fourni)</td>
           </tr>
           <tr>
-            <td class="label">
-              <h3>Dimensions</h3>
-            </td>
-            <td class="value">380 × 150 × 70 mm</td>
-            <td class="checkbox"></td>
+            <th class="nom-caracteristique" scope="row">Boîtier</th>
+            <td class="valeur-caracteristique">Bois, peinture noire mate</td>
           </tr>
           <tr>
-            <td class="label">
-              <h3>Poids</h3>
-            </td>
-            <td class="value">1,4 kg</td>
-            <td class="checkbox"></td>
+            <th class="nom-caracteristique" scope="row">Dimensions</th>
+            <td class="valeur-caracteristique">380 × 150 × 70 mm</td>
           </tr>
           <tr>
-            <td class="label">
-              <h3>Mémoire</h3>
-            </td>
-            <td class="value">Plusieurs centaines de scènes enregistrables</td>
-            <td class="checkbox"></td>
+            <th class="nom-caracteristique" scope="row">Poids</th>
+            <td class="valeur-caracteristique">1,4 kg</td>
+          </tr>
+          <tr>
+            <th class="nom-caracteristique" scope="row">Mémoire</th>
+            <td class="valeur-caracteristique">Plusieurs centaines de scènes enregistrables</td>
           </tr>
         </tbody>
       </table>
     </section>
   </main>
 
-  <footer class="footer">
-    <p class="copyright">&copy; 2026 HALO DMX</p>
-    <nav class="footer-nav" aria-label="Footer navigation">
-      <a href="#top">Top</a>
-      <a href="#work">Fonction</a>
-      <a href="#about">Application</a>
-      <a href="#about">Spécifications</a>
+  <footer class="pied-page">
+    <p>&copy; 2026 HALO DMX</p>
+    <nav class="navigation-pied-page" aria-label="Navigation de pied de page">
+      <a href="#accueil">Haut de page</a>
+      <a href="#produit">Fonction</a>
+      <a href="#informations">Application</a>
+      <a href="#specifications">Spécifications</a>
       <a href="mentionlegal.html">Mentions légales</a>
-      <a class="nav-contact" href="formulaire.html">Précommander</a>
+      <a class="lien-precommande" href="formulaire.html">Précommander</a>
     </nav>
+  </footer>
 
 </body>
 
