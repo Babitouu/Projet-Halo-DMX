@@ -622,3 +622,15 @@ a {
   cursor: pointer;
   
 }
+.c-specs__table {
+  margin-bottom: 2.5rem;
+  overflow: hidden;
+}
+
+.c-specs__table tr td.label {
+  position: relative;
+}
+
+.c-specs__table tr td.value {
+  width: 45%;
+}
