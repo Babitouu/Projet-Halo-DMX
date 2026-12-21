@@ -291,6 +291,14 @@ a {
   letter-spacing: -0.045em;
 }
 
+.titre-avis {
+  margin: 0 0 18px;
+  font-family: "Instrument Serif";
+  font-size: clamp(40px, 6vw, 64px);
+  text-align: left;
+  font-weight: normal;
+}
+
 .liste-avis {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -334,9 +342,10 @@ a {
 
 .titre-tableau {
   margin: 0 0 18px;
-  font-family: "DM Sans";
+  font-family: "Instrument Serif";
   font-size: clamp(40px, 6vw, 64px);
   text-align: left;
+  font-weight: normal;
 }
 
 .titre-tableau h2 {
