@@ -333,7 +333,9 @@ a {
 }
 
 .titre-tableau {
-  padding: 0 0 30px;
+  margin: 0 0 18px;
+  font-family: "DM Sans";
+  font-size: clamp(40px, 6vw, 64px);
   text-align: left;
 }
 
