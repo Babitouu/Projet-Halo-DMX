@@ -71,6 +71,11 @@ a {
   font-size: 14px;
 }
 
+.legende p{
+  font-size:smaller;
+  font-style:italic;
+}
+
 .navigation-principale a,
 .navigation-pied-page a,
 .pied-page > a {
