@@ -1,0 +1,14 @@
+﻿Caractéristique      ; Valeur
+Processeur           ; ESP32-P4 double cœur 400 MHz
+Écran                ; Tactile capacitif 7 pouces, 1024 × 600 pixels
+Commandes            ; 5 footswitchs (Précédent, Suivant, Mode, Tap)
+Sortie lumière       ; DMX512, 1 univers (512 canaux), connecteur XLR 3 broches
+Fréquence DMX        ; 40 trames par seconde
+Audio                ; 2 microphones intégrés (synchronisation au tempo)
+Connectivité         ; WiFi (point d'accès intégré ou connexion à un réseau existant)
+Interface de réglage ; Navigateur web (smartphone, tablette, ordinateur)
+Alimentation         ; 12 V continu, 2 A (adaptateur fourni)
+Boîtier              ; Bois, peinture noire mate
+Dimensions           ; 380 × 150 × 70 mm
+Poids                ; 1,4 kg
+Mémoire              ; Plusieurs centaines de scènes enregistrables

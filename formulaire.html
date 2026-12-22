@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Précommander Halo DMX</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="entete-site">
+    <a class="identite-marque" href="index.html" aria-label="Retour à l'accueil HALO.">
+      <img class="logo-marque" src="Images/HaloDMX-transparent.png" alt="Logo Halo DMX">
+      <span>Halo.</span>
+    </a>
+    <nav class="navigation-principale" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="mentionlegal.html">Mentions légales</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="precommande" class="panneau-contenu">
+      <div class="entete-precommande">
+        <div>
+          <p class="sur-titre">Précommande</p>
+          <h2>Commander Halo DMX</h2>
+          <p>Garantie 2 ans • Inclus : alimentation 12 V et câble DMX 3 m</p>
+        </div>
+        <div class="prix-total" id="prix-total">349 € TTC</div>
+      </div>
+
+      <form id="formulaire-precommande">
+        <div class="ligne-champs">
+          <div>
+            <label for="nom-client">Nom complet</label>
+            <input type="text" id="nom-client" name="nom" placeholder="Votre nom" required>
+          </div>
+          <div>
+            <label for="courriel-client">Adresse e-mail</label>
+            <input type="email" id="courriel-client" name="email" placeholder="exemple@mail.com" required>
+          </div>
+        </div>
+
+        <h3>Informations de carte</h3>
+
+        <label for="numero-carte">Numéro de carte</label>
+        <input type="text" id="numero-carte" name="carte" placeholder="1234 5678 9012 3456" required>
+
+        <div class="ligne-champs">
+          <div>
+            <label for="expiration-carte">Expiration</label>
+            <input type="text" id="expiration-carte" name="expiration" placeholder="MM/AA" required>
+          </div>
+          <div>
+            <label for="code-securite">CVV</label>
+            <input type="text" id="code-securite" name="cvv" placeholder="123" required>
+          </div>
+        </div>
+
+        <button type="submit">Valider la précommande</button>
+        <div class="message-confirmation" id="message-confirmation"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pied-page">
+    <a class="identite-marque" href="index.html">
+      <img class="logo-pied-page" src="Images/HaloDMX.png" alt="Logo Halo DMX">
+      <span>Halo.</span>
+    </a>
+    <p><a href="mentionlegales.html">Mentions légales</a></p>
+    <a href="index.html">Retour au site ←</a>
+  </footer>
+
+  
+</body>
+
+</html>

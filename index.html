@@ -10,124 +10,238 @@
 </head>
 
 <body>
-  <header class="header">
-    <a class="brand" href="#top" aria-label="HALO.">
-      <img class="brand-logo" src="Images/HaloDMX-transparent.png" alt="">
+  <header class="entete-site">
+    <a class="identite-marque" href="#accueil" aria-label="HALO.">
+      <img class="logo-marque" src="Images/HaloDMX-transparent.png" alt="">
       <span>Halo.</span>
     </a>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="#work">Fonction</a>
-      <a href="#about">Application</a>
-      <a href="#about">Spécifications</a>
-      <a class="nav-contact" href="#contact">Précommander</a>
+    <nav class="navigation-principale" aria-label="Navigation principale">
+      <a href="#fonction">Fonction</a>
+      <a href="#avis">Avis</a>
+      <a href="#specifications">Spécifications</a>
+      <a href="mentionlegales.html">Mentions légales</a>
+      <a class="precommander" href="formulaire.html">Précommander</a>
     </nav>
   </header>
 
-  <main id="top">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">Halo DMX</p>
-        <h1 id="hero-title">Vos lumières au bout du<em>pied.</em></h1>
-        <p class="hero-text">Le show lumière d'un vrai concert, sans régisseur.</p>
-        <a class="text-link" href="#work">Découvez le produit<span aria-hidden="true">↓</span></a>
+  <main id="accueil">
+    <section class="accroche" aria-labelledby="titre-accroche">
+      <div class="contenu-accroche">
+        <p class="sur-titre">Halo DMX</p>
+        <h1 id="titre-accroche">Vos lumières au bout du<em>pied.</em></h1>
+        <p class="texte-accroche">Le show lumière d'un vrai concert, sans régisseur.</p>
+        <div class = "boutons">
+          <a class="lien-souligne" href="#fonction">Découvez le produit<span aria-hidden="true">↓</span></a>
+          <a class="precommander" href="formulaire.html#precommande">Précommander</a>
+        </div>
       </div>
-      <img id="Halo_front" src="Images/Image ChatGPT 6 nov. 2026, 01_43_18-2.jpg"
-        alt="Pédalier de contrôle lumière Halo DMX">
+      <div>
+        <img class="image-accroche" src="Images/Image ChatGPT 6 nov. 2026, 01_43_18-2.jpg"
+          alt="Pédalier de contrôle lumière Halo DMX">
+          <p> Image du pédalier vu de face</p>
+
+      </div>
     </section>
 
-    <section class="work" id="work" aria-labelledby="work-title">
-      <div id="explication">
-        <h1>qu'est ce que c'est ?</h1>
-        <p>Halo DMX est un pédalier de contrôle lumière conçu pour les musiciens. Posé au sol à côté de vos pédales
-          d'effets, il pilote les projecteurs de la scène pendant que vous jouez : changement d'ambiance, flash sur le
-          refrain, stroboscope calé sur le tempo… sans régisseur et sans lâcher votre instrument.</p>
+    <section class="section-produit" id="fonction" aria-labelledby="titre-galerie">
+      <div class="description-produit-public-cible">
+        <div class="description-produit">
+          <h1>qu'est ce que c'est ?</h1>
+          <p>Halo DMX est un pédalier de contrôle lumière conçu pour les musiciens. Posé au sol à côté de vos pédales
+            d'effets, il pilote les projecteurs de la scène pendant que vous jouez : changement d'ambiance, flash sur le
+            refrain, stroboscope calé sur le tempo… sans régisseur et sans lâcher votre instrument.</p>
+        </div>
+        <div class="public-cible">
+          <h1>pour qui ?</h1>
+          <p>groupes amateurs et semi-professionnels, musiciens solo, petites salles de concert, bars musicaux, troupes de
+            théâtre, salles de répétition.</p>
       </div>
-      <div id="pour_qui">
-        <h1>pour qui ?</h1>
-        <p>groupes amateurs et semi-professionnels, musiciens solo, petites salles de concert, bars musicaux, troupes de
-          théâtre, salles de répétition.</p>
       </div>
-      <div class="section-heading">
-        <p class="eyebrow">Galerie</p>
-        <h2 id="work-title">Le pédalier Halo DMX</h2>
+      <div class="entete-galerie">
+        <h2 id="titre-galerie">Le pédalier Halo DMX</h2>
       </div>
-      <article class="product-gallery">
-        <div class="image-slider" data-image-slider role="region"
-          aria-roledescription="carrousel" aria-label="Vues du pédalier Halo DMX">
-          <div class="slider-track">
-            <div class="slider-sequence">
-              <figure class="slider-slide" role="group" aria-roledescription="diapositive" aria-label="1 sur 3">
+      <article class="galerie-produit">
+        <section class="galerie-defilante" role="region" aria-roledescription="carrousel" aria-label="Vues du pédalier Halo DMX">
+          <div class="piste-galerie">
+            <div class="serie-galerie">
+              <figure class="vue-galerie" role="group" aria-roledescription="diapositive" aria-label="1 sur 3">
                 <img src="Images/combined-image.jpg" alt="Première vue du pédalier Halo DMX">
               </figure>
-              <figure class="slider-slide" role="group" aria-roledescription="diapositive" aria-label="2 sur 3">
+              <figure class="vue-galerie" role="group" aria-roledescription="diapositive" aria-label="2 sur 3">
                 <img src="Images/combined-image.jpg" alt="Deuxième vue du pédalier Halo DMX">
               </figure>
-              <figure class="slider-slide" role="group" aria-roledescription="diapositive" aria-label="3 sur 3">
+              <figure class="vue-galerie" role="group" aria-roledescription="diapositive" aria-label="3 sur 3">
                 <img src="Images/combined-image.jpg" alt="Vue de face du pédalier Halo DMX">
               </figure>
             </div>
-            <div class="slider-sequence" aria-hidden="true">
-              <figure class="slider-slide">
-                <img src="Images/combined-image.jpg" alt="">
+            <div class="serie-galerie" aria-hidden="true">
+              <figure class="vue-galerie">
+                <img src="Images/combined-image.jpg" alt="Première vue du pédalier Halo DMX">
               </figure>
-              <figure class="slider-slide">
-                <img src="Images/combined-image.jpg" alt="">
+              <figure class="vue-galerie">
+                <img src="Images/combined-image.jpg" alt="Deuxième vue du pédalier Halo DMX">
               </figure>
-              <figure class="slider-slide">
-                <img src="Images/combined-image.jpg" alt="">
+              <figure class="vue-galerie">
+                <img src="Images/combined-image.jpg" alt="Vue de face du pédalier Halo DMX">
               </figure>
             </div>
           </div>
-        </div>
-        <div class="gallery-meta">
-          <h3>Différentes vues</h3>
+        </section>
+        <div class="legende-galerie">
         </div>
       </article>
     </section>
 
-    <section class="about" id="about" aria-labelledby="about-title">
-      <p class="eyebrow">About</p>
-      <div class="about-grid">
-        <h2 id="about-title">Small team.<br>Wide perspective.</h2>
-        <div class="about-copy">
-          <p>We work closely with ambitious people to turn complex ideas into focused, useful and distinctive design.
-          </p>
-          <dl class="services">
-            <div>
-              <dt>01</dt>
-              <dd>Strategy & identity</dd>
-            </div>
-            <div>
-              <dt>02</dt>
-              <dd>Digital design</dd>
-            </div>
-            <div>
-              <dt>03</dt>
-              <dd>Art direction</dd>
-            </div>
-          </dl>
-        </div>
-      </div>
-    </section>
+<section class="section-informations" id="avis" aria-labelledby="titre-informations">
+  <p class="titre-avis" id="titre-informations">AVIS CLIENTS</p>
 
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-      <p class="eyebrow">Start a project</p>
-      <h2 id="contact-title">Have something<br>in mind?</h2>
-      <a class="contact-link" href="mailto:hello@starbis.studio">
-        hello@starbis.studio
-        <span aria-hidden="true">↗</span>
-      </a>
+  <div class="liste-avis">
+    <article class="avis-client">
+      <div class="avis-etoiles">★★★★★</div>
+      <div class="avis-auteur">
+        <strong>Léa M.</strong>, guitariste du groupe Les Pieds Nickelés — <span class="avis-ville">Toulouse</span>
+      </div>
+      <p class="avis-commentaire">
+        « On jouait toujours sous les mêmes néons blancs. Depuis qu'on a Halo DMX, chaque morceau a sa couleur et le public nous dit que ça fait "vrai concert". Le tap tempo sur le strobe pendant le dernier refrain, c'est notre petit effet ! »
+      </p>
+    </article>
+    <article class="avis-client">
+      <div class="avis-etoiles" >★★★★★</div>
+      <div class="avis-auteur">
+        <strong>Karim B.</strong>, musicien solo électro-folk
+      </div>
+      <p class="avis-commentaire">
+        « Je suis seul sur scène avec ma loop station, impossible d'avoir un régisseur. Halo DMX tient dans mon sac à dos et gère tout le show lumière au pied. »
+      </p>
+    </article>
+    <article class="avis-client">
+      <div class="avis-etoiles" >★★★★★</div>
+      <div class="avis-auteur">
+        <strong>Sophie D.</strong>, gérante du Comptoir Rock — <span class="avis-ville">Albi</span>
+      </div>
+      <p class="avis-commentaire">
+        « Notre bar organise des concerts tous les jeudis. On a laissé Halo DMX branché en permanence : les groupes arrivent, branchent, et la salle prend vie immédiatement. »
+      </p>
+    </article>
+    <article class="avis-client">
+      <div class="avis-etoiles" >★★★★★</div>
+      <div class="avis-auteur">
+        <strong>Thomas R.</strong>, batteur et régisseur à ses heures
+      </div>
+      <p class="avis-commentaire">
+        « Je l'ai testé avec mes vieux PAR LED premier prix et deux lyres récupérées : tout a été reconnu en deux minutes chrono. Une vraie libération. »
+      </p>
+    </article>
+    <article class="avis-client">
+      <div class="avis-etoiles">★★★★★</div>
+      <div class="avis-auteur">
+        <strong>Claire V.</strong>, metteuse en scène — <span class="avis-ville">Compagnie du Petit Pont</span>
+      </div>
+      <p class="avis-commentaire">
+        « Pour notre troupe de théâtre, c'est parfait : un coup de pied du comédien en coulisse et on passe d'une ambiance intime à un plein feu sans technicien en régie. »
+      </p>
+    </article>
+    <article class="avis-client">
+      <div class="avis-etoiles">★★★★★</div>
+      <div class="avis-auteur">
+        <strong>Julien S.</strong>, chanteur du groupe Watt Else
+      </div>
+      <p class="avis-commentaire">
+        « Robuste, simple, et le support répond vraiment. J'ai marché dessus en Doc Martens pendant deux tournées, le boîtier n'a pas bronché d'un millimètre. »
+      </p>
+    </article>
+  </div>
+</section>
+
+    <section class="section-specifications" id="specifications" aria-labelledby="titre-specifications">
+      <table class="tableau-specifications">
+        <thead>
+          <tr>
+            <th class="titre-tableau" id="titre-specifications" colspan="2" scope="col">
+              Caractéristiques
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th class="nom-caracteristique" scope="row">Processeur</th>
+            <td class="valeur-caracteristique">ESP32-P4 double cœur 400 MHz</td>
+          </tr>
+          <tr>
+            <th class="nom-caracteristique" scope="row">Écran</th>
+            <td class="valeur-caracteristique">Tactile capacitif 7 pouces, 1024 × 600 pixels</td>
+          </tr>
+          <tr>
+            <th class="nom-caracteristique" scope="row">Commandes</th>
+            <td class="valeur-caracteristique">5 footswitchs (Précédent, Suivant, Mode, Tap)</td>
+          </tr>
+          <tr>
+            <th class="nom-caracteristique" scope="row">Sortie lumière</th>
+            <td class="valeur-caracteristique">DMX512, 1 univers (512 canaux), connecteur XLR 3 broches</td>
+          </tr>
+          <tr>
+            <th class="nom-caracteristique" scope="row">Fréquence DMX</th>
+            <td class="valeur-caracteristique">40 trames par seconde</td>
+          </tr>
+          <tr>
+            <th class="nom-caracteristique" scope="row">Audio</th>
+            <td class="valeur-caracteristique">2 microphones intégrés (synchronisation au tempo)</td>
+          </tr>
+          <tr>
+            <th class="nom-caracteristique" scope="row">Connectivité</th>
+            <td class="valeur-caracteristique">WiFi (point d'accès intégré ou connexion à un réseau existant)</td>
+          </tr>
+          <tr>
+            <th class="nom-caracteristique" scope="row">Interface de réglage</th>
+            <td class="valeur-caracteristique">Navigateur web (smartphone, tablette, ordinateur)</td>
+          </tr>
+          <tr>
+            <th class="nom-caracteristique" scope="row">Alimentation</th>
+            <td class="valeur-caracteristique">12 V continu, 2 A (adaptateur fourni)</td>
+          </tr>
+          <tr>
+            <th class="nom-caracteristique" scope="row">Boîtier</th>
+            <td class="valeur-caracteristique">Bois, peinture noire mate</td>
+          </tr>
+          <tr>
+            <th class="nom-caracteristique" scope="row">Dimensions</th>
+            <td class="valeur-caracteristique">380 × 150 × 70 mm</td>
+          </tr>
+          <tr>
+            <th class="nom-caracteristique" scope="row">Poids</th>
+            <td class="valeur-caracteristique">1,4 kg</td>
+          </tr>
+          <tr>
+            <th class="nom-caracteristique" scope="row">Mémoire</th>
+            <td class="valeur-caracteristique">Plusieurs centaines de scènes enregistrables</td>
+          </tr>
+          <tr>
+            <th class="nom-caracteristique" scope="row">Compatibilité</th>
+            <td class="valeur-caracteristique">Compatible avec la quasi-totalité des projecteurs DMX du marché.</td>
+          </tr>
+          <tr>
+            <th class="nom-caracteristique" scope="row">Conception</th>
+            <td class="valeur-caracteristique">Conçu et assemblé à Toulouse.</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
+    
   </main>
 
-  <footer class="footer">
-    <a class="brand footer-brand" href="#top">
-      <img id="Logo-footer" src="Images/HaloDMX.png" alt="">
-      <span>Halo.</span>
-    </a>
-    <p>Halo DMX corporation</p>
-    <a href="#top">Revenir en haut ↑</a>
+  <footer class="pied-page">
+    <p>&copy; 2026 HALO DMX</p>
+    <a href="mailto:halo@dmx.fr">halo@dmx.fr</a>  
+    <nav class="navigation-pied-page" aria-label="Navigation de pied de page">
+      <a href="#accueil">Haut de page</a>
+      <a href="#fonction">Fonction</a>
+      <a href="#avis">Avis</a>
+      <a href="#specifications">Spécifications</a>
+      <a href="mentionlegales.html">Mentions légales</a>
+      <a class="lien-precommande" href="formulaire.html">Précommander</a>
+    </nav>
   </footer>
+
 </body>
 
 </html>
