@@ -67,6 +67,6 @@ Les fonctionnalités et caractéristiques décrites correspondent au concept pr�
 
 > **Important :** le formulaire de précommande affiché sur le site est une maquette. Aucun paiement ni commande n'est traité. N'y saisissez pas de véritables coordonnées bancaires.
 
-## C'est un projet etudiant
+C'est un projet étudiant,
 Le Halo DMX est un produit fictif, il n'existe pas de véritable site de vente en ligne pour ce produit, le projet est à but pédagogique et n'est pas commercial.
 
