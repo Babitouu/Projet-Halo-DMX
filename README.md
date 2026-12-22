@@ -65,7 +65,7 @@ Le projet s'adresse notamment aux groupes amateurs et semi-professionnels, aux m
 
 Ce dépôt contient le **site vitrine** du projet : des pages HTML, une feuille de styles CSS, des visuels et des informations de présentation. Le site est publié avec GitHub Pages. Il ne contient pas le firmware du pédalier ni le logiciel embarqué ou l'interface web de contrôle du matériel.
 
-Les fonctionnalités et caractéristiques décrites correspondent au concept présenté et ne constituent pas une confirmation de disponibilité ou de validation technique d'un produit commercial.
+Les fonctionnalités et caractéristiques décrites correspondent au concept fictif présenté par notre professeur et ne constituent pas un véritable produit disponibilite et/ou en vente.
 
 > **Important :** le formulaire de précommande affiché sur le site est une maquette. Aucun paiement ni commande n'est traité. N'y saisissez pas de véritables coordonnées bancaires.
 
