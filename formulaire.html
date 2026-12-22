@@ -74,29 +74,7 @@
     <a href="index.html">Retour au site ←</a>
   </footer>
 
-  <script>
-    function mettreAJourPrix() {
-      const qty = parseInt(document.getElementById("quantite").value, 10);
-      document.getElementById("prix-total").textContent = (qty * 349).toLocaleString("fr-FR") + " € TTC";
-    }
-
-    document.getElementById("formulaire-precommande").addEventListener("submit", function (e) {
-      e.preventDefault();
-      const nom = document.getElementById("nom-client").value.trim();
-      const email = document.getElementById("courriel-client").value.trim();
-      const qty = document.getElementById("quantite").value;
-      const box = document.getElementById("message-confirmation");
-
-      const annee = Math.floor(Math.random() * (2051 - 2027 + 1)) + 2027;
-      const mois = String(Math.floor(Math.random() * 12) + 1).padStart(2, "0");
-      const jour = String(Math.floor(Math.random() * 28) + 1).padStart(2, "0");
-
-      box.style.display = "block";
-      box.innerHTML = `<strong>Merci ${nom} !</strong><br>
-        Précommande de ${qty} pédalier(s) enregistrée pour <strong>${email}</strong>.<br>
-        Date de livraison estimée : <strong>${jour}/${mois}/${annee}</strong>.`;
-    });
-  </script>
+  
 </body>
 
 </html>
