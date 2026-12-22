@@ -1,0 +1,18 @@
+Voici nos utilisations de l'IA dans ce projet :
+
+Le slider a été généré par IA (Copilot fusion)
+
+_________________________Prompts pour Gemini auto_____________________________________________
+à partir de ces images fait une autre image de ce produit avec des dimensions verticales
+
+fait une autre vue sur le côté, image verticale et moins larger que la première
+
+les dimensions de l'image sont bien mais le produit n'est pas aussi long en hauteur vérifie à partir des images que je t'ai donné
+
+réduit la largeur de l'image, le produit doit être entièrement sur le côté
+
+fait exactement la même image mais le point de vue doit être au côté opposé
+____________________________________________________________________________________________
+
+
+Le dossier IA contient des screenshots de la conversation avec Gemini
