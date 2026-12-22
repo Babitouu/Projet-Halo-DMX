@@ -1,4 +1,4 @@
-Projet Halo DMX
+
 # Halo DMX
 
 **Vos lumières au bout du pied.**
